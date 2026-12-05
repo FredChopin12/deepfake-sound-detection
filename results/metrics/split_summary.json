@@ -1,0 +1,93 @@
+{
+  "chosen_seed": 440,
+  "max_size_error": 0.0055,
+  "spoof_gap": 0.0419,
+  "total_clips": 31779,
+  "total_speakers": 54,
+  "splits": {
+    "train": {
+      "n_clips": 22421,
+      "clip_fraction": 0.7055,
+      "n_speakers": 35,
+      "n_bona_fide": 14327,
+      "n_spoof": 8094,
+      "spoof_pct": 36.1,
+      "speakers": [
+        "2Pac",
+        "Adam Driver",
+        "Alec Guinness",
+        "Barack Obama",
+        "Bernie Sanders",
+        "Bill Burr",
+        "Billie Eilish",
+        "Boris Johnson",
+        "Christopher Hitchens",
+        "Dave Chappelle",
+        "Donald Trump",
+        "Dwight Eisenhower",
+        "FDR",
+        "Frank Sinatra",
+        "George W. Bush",
+        "Gilbert Gottfried",
+        "Harry Truman",
+        "Jeff Goldblum",
+        "Jerry Seinfeld",
+        "Jimmy Carter",
+        "Kamala Harris",
+        "Malcolm X",
+        "Mark Zuckerberg",
+        "Milton Friedman",
+        "Mitch Hedberg",
+        "Mr. Rogers",
+        "Nelson Mandela",
+        "Nick Offerman",
+        "Norm MacDonald",
+        "Orson Welles",
+        "Queen Elizabeth II",
+        "Richard Nixon",
+        "Ronald Reagan",
+        "Scarlett Johansson",
+        "The Notorious B.I.G."
+      ]
+    },
+    "val": {
+      "n_clips": 4625,
+      "clip_fraction": 0.1455,
+      "n_speakers": 10,
+      "n_bona_fide": 2810,
+      "n_spoof": 1815,
+      "spoof_pct": 39.24,
+      "speakers": [
+        "Alexandria Ocasio-Cortez",
+        "Ayn Rand",
+        "Calvin Coolidge",
+        "George Carlin",
+        "JFK",
+        "Louis C.K.",
+        "Louis Farrakhan",
+        "Lyndon Johnson",
+        "Robert Kardashian",
+        "William F. Buckley"
+      ]
+    },
+    "test": {
+      "n_clips": 4733,
+      "clip_fraction": 0.1489,
+      "n_speakers": 9,
+      "n_bona_fide": 2826,
+      "n_spoof": 1907,
+      "spoof_pct": 40.29,
+      "speakers": [
+        "Alan Watts",
+        "Arnold Schwarzenegger",
+        "Bill Clinton",
+        "Bob Ross",
+        "John Cleese",
+        "Kanye West",
+        "Martin Luther King",
+        "Tucker Carlson",
+        "Winston Churchill"
+      ]
+    }
+  }
+}

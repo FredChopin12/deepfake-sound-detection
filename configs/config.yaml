@@ -1,0 +1,70 @@
+# All parameters for the pipeline live here (no magic numbers inside scripts).
+# Paths are relative to the project root.
+
+seed: 42
+
+paths:
+  raw_dir: data/raw/release_in_the_wild
+  processed_dir: data/processed
+  models_dir: models
+  logs_dir: results/logs
+  metrics_dir: results/metrics
+  figures_dir: results/figures
+
+audio:
+  sample_rate: 16000
+  clip_seconds: 4.0          # every clip is cropped / repeat-padded to this length
+
+split:                       # speaker-disjoint split (S1)
+  fractions: {train: 0.70, val: 0.15, test: 0.15}
+  n_candidate_seeds: 1000    # try seeds 42..1041, keep the most balanced split
+  max_size_error: 0.02       # each split's share of clips may be off by at most 2 points
+  max_spoof_gap: 0.05        # spoof share may differ by at most 5 percentage points
+
+mel:                         # log-mel spectrogram (S2)
+  n_fft: 512                 # 32 ms FFT
+  win_length: 400            # 25 ms window
+  hop_length: 160            # 10 ms hop
+  n_mels: 80
+  f_min: 20
+  f_max: 8000                # Nyquist of 16 kHz audio
+  top_db: 80
+  batch_size: 64
+  io_threads: 8              # threads that read wav files in parallel
+
+acoustic:                    # hand-crafted features (S3)
+  n_mfcc: 20
+  mfcc_n_mels: 40
+  delta_width: 9
+  formant:
+    max_number_of_formants: 5
+    maximum_formant: 5500
+    time_step: 0.01
+  pitch:
+    floor: 75
+    ceiling: 500
+    time_step: 0.01
+  n_jobs: -2                 # joblib: all cores except one
+  chunk_size: 500            # rows written to the partial CSV at a time (allows resume)
+  clip_z: 10.0               # clip standardized features to [-10, 10] to tame outliers
+
+train:                       # S4, identical for all models
+  batch_size: 64
+  lr: 0.001
+  weight_decay: 0.0001
+  max_epochs: 30
+  early_stop_patience: 5
+  lr_factor: 0.5
+  lr_patience: 2
+  dropout: 0.3
+  freq_mask: 15              # SpecAugment (training only)
+  time_mask: 40
+  mixed_precision: true
+  num_workers: 0             # Windows: keep data loading in the main process
+
+evaluate:                    # S5
+  n_bootstrap: 1000
+
+explain:                     # S6
+  n_permutation_repeats: 10
+  top_k_features: 15
