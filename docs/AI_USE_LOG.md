@@ -9,6 +9,12 @@ Ingat: AI hanya boleh dipakai di Step 1 (brainstorming topik, kata kunci, konsep
 | 22 Okt 2026 | Idea and content discussion | Claude | "Coba jelaskan lebih lanjut tentang deteksi suara deepfake" | Penjelasan konsep umum & kata kunci |
 | 22 Okt 2026 | Others: general concepts | Claude | "Bagaimana kita bisa mendapatkan semua data tersebut" | Mencari sumber dataset |
 | 22 Okt 2026 | Text/Script generation (outline) | Claude | "Langkah apa yang harus saya ambil pertama" | Outline langkah awal & struktur folder proyek |
+| 6 Des 2026 | Kode S1 – manifest & split | Claude Code | Implementasi PRD (`docs/PRD_deepfake_detection.md`) bagian S1 | `configs/config.yaml`, `src/config.py`, `src/utils.py`, `src/make_manifest.py`; menjalankan split speaker-disjoint |
+| 6 Des 2026 | Kode S2 – mel spectrogram | Claude Code | Implementasi PRD bagian S2 | `src/audio.py`, `src/cache_mel.py`; membuat cache log-mel dan `mel_examples.png` |
+| 6 Des 2026 | Kode S3 – fitur akustik | Claude Code | Implementasi PRD bagian S3 | `src/extract_acoustic.py` (MFCC, formant, F0/jitter/shimmer/HNR via parselmouth); menjalankan ekstraksi |
+| 6 Des 2026 | Kode S4 – model & training | Claude Code | Implementasi PRD bagian S4 | `src/datasets.py`, `src/models.py`, `src/train.py`; menjalankan training 3 model + ablasi + seed tambahan |
+| 6 Des 2026 | Kode S5 – evaluasi | Claude Code | Implementasi PRD bagian S5 | `src/metrics.py`, `src/evaluate.py`; menghasilkan angka & grafik di `results/` (tanpa interpretasi) |
+| 6 Des 2026 | Kode S6 – penjelasan model | Claude Code | Implementasi PRD bagian S6 | `src/explain.py` (Grad-CAM, permutation importance, per-speaker); menghasilkan angka & grafik di `results/` |
 |  |  |  |  |  |
 
 Perkiraan kontribusi AI pada hasil akhir: **_(diisi sendiri)_ %**

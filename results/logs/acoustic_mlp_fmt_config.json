@@ -1,0 +1,62 @@
+{
+  "run": "acoustic_mlp_fmt",
+  "model": "acoustic_mlp",
+  "seed": 42,
+  "groups": [
+    "fmt"
+  ],
+  "n_features": 12,
+  "feature_columns": [
+    "fmt_F1_mean",
+    "fmt_F1_std",
+    "fmt_F1_median",
+    "fmt_F2_mean",
+    "fmt_F2_std",
+    "fmt_F2_median",
+    "fmt_F3_mean",
+    "fmt_F3_std",
+    "fmt_F3_median",
+    "fmt_B1_mean",
+    "fmt_B2_mean",
+    "fmt_B3_mean"
+  ],
+  "n_parameters": 37121,
+  "pos_weight": 1.7700765999505808,
+  "n_train": 22421,
+  "n_val": 4625,
+  "device": "cuda",
+  "max_epochs": 30,
+  "train": {
+    "batch_size": 64,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "max_epochs": 30,
+    "early_stop_patience": 5,
+    "lr_factor": 0.5,
+    "lr_patience": 2,
+    "dropout": 0.3,
+    "freq_mask": 15,
+    "time_mask": 40,
+    "mixed_precision": true,
+    "num_workers": 0
+  },
+  "mel": {
+    "n_fft": 512,
+    "win_length": 400,
+    "hop_length": 160,
+    "n_mels": 80,
+    "f_min": 20,
+    "f_max": 8000,
+    "top_db": 80,
+    "batch_size": 64,
+    "io_threads": 8
+  },
+  "audio": {
+    "sample_rate": 16000,
+    "clip_seconds": 4.0
+  },
+  "best_epoch": 7,
+  "best_val_eer": 0.3958388478770233,
+  "epochs_run": 12,
+  "train_time_min": 0.4304709899998367
+}

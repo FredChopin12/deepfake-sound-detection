@@ -1,0 +1,14 @@
+Run mel_cnn: 388,577 parameters, pos_weight 1.770, device cuda
+epoch  1 | train loss 0.1102 | val loss 0.2609 | val EER 0.0180 | AUC 0.9869 | lr 1.0e-03 | 24s *
+epoch  2 | train loss 0.0579 | val loss 0.5334 | val EER 0.0240 | AUC 0.9894 | lr 1.0e-03 | 22s 
+epoch  3 | train loss 0.0419 | val loss 0.1289 | val EER 0.0151 | AUC 0.9853 | lr 1.0e-03 | 22s *
+epoch  4 | train loss 0.0336 | val loss 2.0369 | val EER 0.0377 | AUC 0.9877 | lr 1.0e-03 | 19s 
+epoch  5 | train loss 0.0306 | val loss 1.3718 | val EER 0.0234 | AUC 0.9838 | lr 1.0e-03 | 22s 
+epoch  6 | train loss 0.0272 | val loss 0.2012 | val EER 0.0190 | AUC 0.9832 | lr 1.0e-03 | 25s 
+epoch  7 | train loss 0.0186 | val loss 0.1829 | val EER 0.0164 | AUC 0.9845 | lr 5.0e-04 | 25s 
+epoch  8 | train loss 0.0128 | val loss 0.1716 | val EER 0.0156 | AUC 0.9869 | lr 5.0e-04 | 24s 
+Early stopping: no val EER improvement for 5 epochs
+
+=== S4 summary (mel_cnn) ===
+Best epoch 3 with val EER 0.0151 (8 epochs, 3.1 min)
+Saved: models/mel_cnn.pt, results/logs/mel_cnn_history.csv, results/logs/mel_cnn_config.json

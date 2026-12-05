@@ -1,0 +1,4 @@
+model_a,model_b,b,c,statistic,p_value,test
+mel_cnn,acoustic_mlp,87,41,15.8203125,6.965075439264372e-05,chi2_cc
+mel_cnn,fusion,215,16,169.71428571428572,8.542198072680363e-39,chi2_cc
+acoustic_mlp,fusion,169,16,124.88648648648649,5.389095275229734e-29,chi2_cc

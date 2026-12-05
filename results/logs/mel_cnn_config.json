@@ -1,0 +1,51 @@
+{
+  "run": "mel_cnn",
+  "model": "mel_cnn",
+  "seed": 42,
+  "groups": [
+    "mfcc",
+    "fmt",
+    "vq"
+  ],
+  "n_features": null,
+  "feature_columns": null,
+  "n_parameters": 388577,
+  "pos_weight": 1.7700765999505808,
+  "n_train": 22421,
+  "n_val": 4625,
+  "device": "cuda",
+  "max_epochs": 30,
+  "train": {
+    "batch_size": 64,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "max_epochs": 30,
+    "early_stop_patience": 5,
+    "lr_factor": 0.5,
+    "lr_patience": 2,
+    "dropout": 0.3,
+    "freq_mask": 15,
+    "time_mask": 40,
+    "mixed_precision": true,
+    "num_workers": 0
+  },
+  "mel": {
+    "n_fft": 512,
+    "win_length": 400,
+    "hop_length": 160,
+    "n_mels": 80,
+    "f_min": 20,
+    "f_max": 8000,
+    "top_db": 80,
+    "batch_size": 64,
+    "io_threads": 8
+  },
+  "audio": {
+    "sample_rate": 16000,
+    "clip_seconds": 4.0
+  },
+  "best_epoch": 3,
+  "best_val_eer": 0.015111810436947933,
+  "epochs_run": 8,
+  "train_time_min": 3.0681314849998063
+}

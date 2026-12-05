@@ -1,0 +1,12 @@
+{
+  "n_rows": 31779,
+  "n_features": 142,
+  "features_per_group": {
+    "mfcc": 120,
+    "fmt": 12,
+    "vq": 10
+  },
+  "extraction_time_s_this_run": 382.6,
+  "clips_this_run": 31779,
+  "n_jobs": -2
+}

@@ -1,0 +1,29 @@
+0 clips already done, 31779 to go
+Acoustic features:   0%|          | 0/31779 [00:00<?, ?it/s]Acoustic features:   2%|1         | 500/31779 [00:14<15:14, 34.19it/s]Acoustic features:   3%|3         | 1000/31779 [00:20<09:35, 53.50it/s]Acoustic features:   5%|4         | 1500/31779 [00:25<07:45, 65.10it/s]Acoustic features:   6%|6         | 2000/31779 [00:31<06:54, 71.77it/s]Acoustic features:   8%|7         | 2500/31779 [00:37<06:22, 76.64it/s]Acoustic features:   9%|9         | 3000/31779 [00:43<05:59, 79.94it/s]Acoustic features:  11%|#1        | 3500/31779 [00:49<05:46, 81.60it/s]Acoustic features:  13%|#2        | 4000/31779 [00:55<05:36, 82.51it/s]Acoustic features:  14%|#4        | 4500/31779 [01:01<05:32, 82.14it/s]Acoustic features:  16%|#5        | 5000/31779 [01:07<05:24, 82.42it/s]Acoustic features:  17%|#7        | 5500/31779 [01:13<05:15, 83.33it/s]Acoustic features:  19%|#8        | 6000/31779 [01:18<05:06, 84.01it/s]Acoustic features:  20%|##        | 6500/31779 [01:24<04:57, 85.11it/s]Acoustic features:  22%|##2       | 7000/31779 [01:30<04:44, 87.10it/s]Acoustic features:  24%|##3       | 7500/31779 [01:35<04:37, 87.55it/s]Acoustic features:  25%|##5       | 8000/31779 [01:41<04:32, 87.20it/s]Acoustic features:  27%|##6       | 8500/31779 [01:47<04:24, 88.08it/s]Acoustic features:  28%|##8       | 9000/31779 [01:52<04:17, 88.49it/s]Acoustic features:  30%|##9       | 9500/31779 [01:58<04:11, 88.70it/s]Acoustic features:  31%|###1      | 10000/31779 [02:03<04:04, 89.07it/s]Acoustic features:  33%|###3      | 10500/31779 [02:09<03:58, 89.34it/s]Acoustic features:  35%|###4      | 11000/31779 [02:15<03:55, 88.23it/s]Acoustic features:  36%|###6      | 11500/31779 [02:20<03:49, 88.25it/s]Acoustic features:  38%|###7      | 12000/31779 [02:26<03:42, 88.79it/s]Acoustic features:  39%|###9      | 12500/31779 [02:31<03:35, 89.51it/s]Acoustic features:  41%|####      | 13000/31779 [02:37<03:28, 90.21it/s]Acoustic features:  42%|####2     | 13500/31779 [02:42<03:23, 89.77it/s]Acoustic features:  44%|####4     | 14000/31779 [02:48<03:17, 90.02it/s]Acoustic features:  46%|####5     | 14500/31779 [02:54<03:15, 88.41it/s]Acoustic features:  47%|####7     | 15000/31779 [03:00<03:14, 86.38it/s]Acoustic features:  49%|####8     | 15500/31779 [03:06<03:08, 86.22it/s]Acoustic features:  50%|#####     | 16000/31779 [03:12<03:03, 86.11it/s]Acoustic features:  52%|#####1    | 16500/31779 [03:17<02:57, 85.92it/s]Acoustic features:  53%|#####3    | 17000/31779 [03:23<02:53, 85.05it/s]Acoustic features:  55%|#####5    | 17500/31779 [03:29<02:47, 85.48it/s]Acoustic features:  57%|#####6    | 18000/31779 [03:35<02:42, 85.02it/s]Acoustic features:  58%|#####8    | 18500/31779 [03:41<02:36, 84.59it/s]Acoustic features:  60%|#####9    | 19000/31779 [03:47<02:30, 85.16it/s]Acoustic features:  61%|######1   | 19500/31779 [03:53<02:24, 85.08it/s]Acoustic features:  63%|######2   | 20000/31779 [03:59<02:19, 84.57it/s]Acoustic features:  65%|######4   | 20500/31779 [04:05<02:12, 84.83it/s]Acoustic features:  66%|######6   | 21000/31779 [04:10<02:06, 85.51it/s]Acoustic features:  68%|######7   | 21500/31779 [04:16<02:00, 85.00it/s]Acoustic features:  69%|######9   | 22000/31779 [04:23<01:58, 82.43it/s]Acoustic features:  71%|#######   | 22500/31779 [04:29<01:54, 81.27it/s]Acoustic features:  72%|#######2  | 23000/31779 [04:35<01:48, 81.09it/s]Acoustic features:  74%|#######3  | 23500/31779 [04:42<01:42, 80.68it/s]Acoustic features:  76%|#######5  | 24000/31779 [04:48<01:37, 80.17it/s]Acoustic features:  77%|#######7  | 24500/31779 [04:54<01:29, 81.04it/s]Acoustic features:  79%|#######8  | 25000/31779 [05:00<01:22, 82.53it/s]Acoustic features:  80%|########  | 25500/31779 [05:06<01:15, 83.66it/s]Acoustic features:  82%|########1 | 26000/31779 [05:11<01:08, 84.33it/s]Acoustic features:  83%|########3 | 26500/31779 [05:18<01:03, 82.95it/s]Acoustic features:  85%|########4 | 27000/31779 [05:24<00:58, 82.14it/s]Acoustic features:  87%|########6 | 27500/31779 [05:30<00:52, 81.34it/s]Acoustic features:  88%|########8 | 28000/31779 [05:37<00:46, 80.74it/s]Acoustic features:  90%|########9 | 28500/31779 [05:42<00:39, 82.12it/s]Acoustic features:  91%|#########1| 29000/31779 [05:48<00:33, 83.60it/s]Acoustic features:  93%|#########2| 29500/31779 [05:54<00:27, 84.01it/s]Acoustic features:  94%|#########4| 30000/31779 [06:00<00:21, 83.53it/s]Acoustic features:  96%|#########5| 30500/31779 [06:06<00:15, 82.30it/s]Acoustic features:  98%|#########7| 31000/31779 [06:12<00:09, 82.39it/s]Acoustic features:  99%|#########9| 31500/31779 [06:19<00:03, 82.31it/s]Acoustic features: 100%|##########| 31779/31779 [06:22<00:00, 81.48it/s]Acoustic features: 100%|##########| 31779/31779 [06:22<00:00, 83.07it/s]
+
+=== S3 summary ===
+Rows: 31779  Features: 142  {'mfcc': 120, 'fmt': 12, 'vq': 10}
+Time this run: 6.4 min for 31779 clips
+Columns with NaN:
+         feature  nan_pct
+     fmt_F1_mean    0.472
+      fmt_F1_std    0.472
+   fmt_F1_median    0.472
+     fmt_F2_mean    0.472
+      fmt_F2_std    0.472
+   fmt_F2_median    0.472
+     fmt_F3_mean    0.472
+      fmt_F3_std    0.472
+   fmt_F3_median    0.472
+     fmt_B1_mean    0.472
+     fmt_B2_mean    0.472
+     fmt_B3_mean    0.472
+      vq_f0_mean    0.472
+       vq_f0_std    0.472
+       vq_f0_min    0.472
+       vq_f0_max    0.472
+ vq_jitter_local    0.491
+   vq_jitter_rap    0.526
+vq_shimmer_local    0.532
+ vq_shimmer_apq3    0.673
+Saved: data/processed/acoustic_features.csv, results/metrics/acoustic_nan_report.csv
