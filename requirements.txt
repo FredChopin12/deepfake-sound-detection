@@ -1,4 +1,4 @@
-# Deep learning (PyTorch dipasang oleh install_libs.bat: versi GPU jika ada NVIDIA)
+# Deep learning: PyTorch (versi GPU sudah terpasang lewat install_libs.bat)
 torch
 torchvision
 torchaudio
@@ -14,5 +14,6 @@ scikit-learn
 matplotlib
 seaborn
 tqdm
+pyyaml
 # Notebook di VS Code
 ipykernel
