@@ -1,0 +1,18 @@
+# Deep learning (PyTorch dipasang oleh install_libs.bat: versi GPU jika ada NVIDIA)
+torch
+torchvision
+torchaudio
+# Audio & fitur akustik
+librosa
+soundfile
+praat-parselmouth
+opensmile
+# Data, evaluasi, visualisasi
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+tqdm
+# Notebook di VS Code
+ipykernel
