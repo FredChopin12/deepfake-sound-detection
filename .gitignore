@@ -43,3 +43,6 @@ Desktop.ini
 # --- Rahasia (token API Kaggle / Hugging Face) ---
 .env
 kaggle.json
+
+# Salinan dataset yang terekstrak di dalam notebooks/ (dataset asli ada di data/raw/)
+notebooks/in_the_wild/
