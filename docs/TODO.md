@@ -40,15 +40,15 @@ Bagian ini paling penting untuk presentasi dan verification question.
 
 ## 3. Notebook
 
-- [ ] **`notebooks/01_eda.ipynb`**: eksplorasi data, dikerjakan sendiri. Contohnya distribusi label,
+- [x] **`notebooks/01_eda.ipynb`**: eksplorasi data *(kode & grafik sudah dibuat; bagian `Catatan observasi` diisi sendiri)*. Contohnya distribusi label,
   jumlah klip per penutur, distribusi durasi asli vs palsu, dan contoh spektrogram.
-- [ ] **`notebooks/02_results.ipynb`** (opsional): memuat `results/` untuk membuat tabel dan grafik laporan.
+- [x] **`notebooks/02_results.ipynb`** (opsional): memuat `results/` untuk membuat tabel dan grafik laporan.
   Notebook ini boleh dibuat dengan bantuan AI karena hanya merapikan hasil, tanpa interpretasi.
 
 ## 4. Diagram (`docs/diagrams/`)
 
-- [ ] **Diagram workflow**: data mentah → manifest dan split → log-mel / fitur akustik → training → evaluasi → penjelasan.
-- [ ] **Diagram arsitektur** ketiga model. Detail lapisannya ada di `src/models.py`, dan jumlah
+- [x] **Diagram workflow**: `docs/diagrams/workflow_pipeline.png` & `.svg` (data mentah → manifest dan split → log-mel / fitur akustik → training → evaluasi → penjelasan, dibuat via `src/make_diagrams.py`).
+- [x] **Diagram arsitektur** ketiga model: `docs/diagrams/model_architectures.png` & `.svg`. Detail lapisannya ada di `src/models.py`, dan jumlah
   parameternya ada di `results/logs/*_config.json`.
 
 ## 5. Laporan PDF (6–8 halaman, simpan di `report/`)

@@ -15,6 +15,8 @@ Ingat: AI hanya boleh dipakai di Step 1 (brainstorming topik, kata kunci, konsep
 | 6 Des 2026 | Kode S4 – model & training | Claude Code | Implementasi PRD bagian S4 | `src/datasets.py`, `src/models.py`, `src/train.py`; menjalankan training 3 model + ablasi + seed tambahan |
 | 6 Des 2026 | Kode S5 – evaluasi | Claude Code | Implementasi PRD bagian S5 | `src/metrics.py`, `src/evaluate.py`; menghasilkan angka & grafik di `results/` (tanpa interpretasi) |
 | 6 Des 2026 | Kode S6 – penjelasan model | Claude Code | Implementasi PRD bagian S6 | `src/explain.py` (Grad-CAM, permutation importance, per-speaker); menghasilkan angka & grafik di `results/` |
+| 14 Des 2026 | Notebook eksplorasi & ringkasan hasil | Antigravity (Gemini) | "oke bantau saya buatkan dong yang belum dibuat" | Membuat kode `notebooks/01_eda.ipynb` (eksplorasi dataset, penutur, durasi, spektrogram, fitur akustik) dan `notebooks/02_results.ipynb` (tabel & visualisasi metrik di `results/` tanpa interpretasi naratif) |
+| 14 Des 2026 | Diagram workflow, arsitektur & pembaruan `02_results.ipynb` | Antigravity (Gemini) | "oke silahkan lakukan semua yang belum" | Membuat `src/make_diagrams.py` dan menghasilkan `docs/diagrams/workflow_pipeline.{png,svg}` & `docs/diagrams/model_architectures.{png,svg}`; menambahkan kolom Precision/Recall & tampilan diagram ke `notebooks/02_results.ipynb` |
 |  |  |  |  |  |
 
 Perkiraan kontribusi AI pada hasil akhir: **_(diisi sendiri)_ %**
